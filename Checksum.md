@@ -1,4 +1,4 @@
-Checksum [[Home]]
+[[Home]] Checksum
 
 Iterating in `3 byte steps` and `shifting` them cast to `u64` by a `(0..31) clamped multiple of 7`.
 Writing out all the shift amount and the results I came up with the sequence
