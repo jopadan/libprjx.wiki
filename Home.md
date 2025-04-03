@@ -1,2 +1,1 @@
-[[Checksum]]||Home
-- [[Checksum]]
+[[Checksum]] Home
