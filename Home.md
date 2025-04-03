@@ -1,2 +1,2 @@
-|[[Checksum]]|Home|
+[[Checksum]]||Home
 - [[Checksum]]
