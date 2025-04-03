@@ -1,7 +1,7 @@
-Iterating in 3 byte steps and shifting them cast to u64 by a (0..31) clamped multiple of 7.
+Iterating in `3 byte steps` and `shifting` them cast to `u64` by a `(0..31) clamped multiple of 7`.
 Writing out all the shift amount and the results I came up with the sequence
-(2,3,5|7|14,21,28|31|35|37) alternating between prime numbers and multiples of 7 and the term LFSL
-Use the sequence to generate Mersenne primes for the loop shift step.
+`(2,3,5|7|14,21,28|31|35|37)` alternating between `prime numbers` and `multiples of 7` and the term `LFSL`
+Use the sequence to generate `Mersenne primes` from the `loop shift step`.
 
 ```cpp
     constexpr i64 compute_block( u8 buf[4096], u64 len, u32 shl = 0)
