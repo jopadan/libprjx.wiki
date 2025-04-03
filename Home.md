@@ -1,2 +1,2 @@
-Welcome to the libprjx wiki!
+|[[Checksum]]|Home|
 - [[Checksum]]
